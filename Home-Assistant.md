@@ -1,0 +1,112 @@
+[Home Assistant](https://home-assistant.io/) (HASS) is an open-source home automation platform running on Python 3.
+
+Configure HASS by editing the file ``configuration.yaml`` to be found in folder ``.homeassistant`` at first installation or ``/config`` if using [Hass.io](https://www.home-assistant.io/hassio/).
+
+After every change to the configuration file you'll need to restart HASS to make it aware of the changes. On my Hass.io system I perform the command ``hassio ha restart``.
+
+## EQ3 Bluetooth smart thermostat
+
+To use your EQ3 Bluetooth smart thermostat in your HASS installation, add the following to your HASS `configuration.yaml` file:
+
+```yaml
+# Example configuration.yaml entry
+climate: 
+ - platform: mqtt 
+   qos: 1 
+   name: Bedroom Thermostat
+   current_temperature_topic: thermostat/bedroom/current_temperature 
+   temperature_state_topic: thermostat/bedroom/target_temperature 
+   temperature_command_topic: thermostat/bedroom/target_temperature/set 
+   mode_state_topic: thermostat/bedroom/mode 
+   mode_command_topic: thermostat/bedroom/mode/set 
+   away_mode_state_topic: thermostat/bedroom/away 
+   away_mode_command_topic: thermostat/bedroom/away/set 
+   modes: 
+     - boost 
+     - away 
+     - manual 
+     - auto 
+     - on 
+     - off
+```
+
+For an explanation of this config see the  [MQTT HVAC](https://www.home-assistant.io/components/climate.mqtt/) page on the HASS Wiki.
+
+## Xiaomi Mi Scale
+
+To use your Xiaomi Mi Scale in your HASS installation, add the following to your HASS `configuration.yaml` file:
+
+```yaml
+# Example configuration.yaml entry
+sensor: 
+- platform: mqtt
+  name: "miscale"
+  state_topic: "miscale/weight/kg"
+  unit_of_measurement: "kg"
+```
+
+For an explanation of this config see the  [MQTT Sensor](https://www.home-assistant.io/components/sensor.mqtt/) page on the HASS Wiki.
+
+## Linak Desk
+
+To use your Linak Desk via DPG bluetooth remote in your HASS installation, add the following to your HASS `configuration.yaml` file:
+
+```yaml
+# Example configuration.yaml entry
+sensor: 
+- platform: mqtt
+  name: "Desk height"
+  state_topic: "linak_desk/height/cm"
+  unit_of_measurement: "cm"
+```
+
+For an explanation of this config see the  [MQTT Sensor](https://www.home-assistant.io/components/sensor.mqtt/) page on the HASS Wiki.
+
+## Xiaomi Mi Flora plant sensor
+
+To use your Xiaomi Mi Flora plant sensor in your HASS installation, add the following to your HASS `configuration.yaml` file:
+
+```yaml
+# Example configuration.yaml entry
+plant:
+  herbs:
+    sensors:
+      moisture: sensor.miflora_herbs_moisture
+      battery: sensor.miflora_herbs_battery
+      temperature: sensor.miflora_herbs_temperature
+      conductivity: sensor.miflora_herbs_conductivity
+      brightness: sensor.miflora_herbs_brightness
+    min_moisture: 20
+    max_moisture: 60
+    min_battery: 17
+    min_conductivity: 500
+    min_temperature: 15
+
+- platform: mqtt
+  state_topic: miflora/herbs/temperature
+  name: "MiFlora Temperature"
+  unit_of_measurement: "°C"
+  icon_template: mdi:thermometer
+- platform: mqtt
+  state_topic: miflora/herbs/moisture
+  name: "MiFlora Moisture"
+  unit_of_measurement: "%"
+  icon_template: mdi:water
+- platform: mqtt
+  state_topic: miflora/herbs/light
+  name: "MiFlora Light"
+  unit_of_measurement: "lux"
+  icon_template: mdi:lightbulb
+- platform: mqtt
+  state_topic: miflora/herbs/conductivity
+  name: "MiFlora Conductivity"
+  unit_of_measurement: "us/cm"
+  icon_template: mdi:flash
+- platform: mqtt
+  state_topic: miflora/herbs/battery
+  name: "MiFlora Battery"
+  unit_of_measurement: "%"
+  icon_template: mdi:battery-90
+```
+
+For an explanation of this config see the  [Plant Monitor](https://www.home-assistant.io/components/plant/) page on the HASS Wiki.
