@@ -1,7 +1,7 @@
 ## Needed Hardware
 
 * One of the [supported hardwares](https://github.com/zewelor/bt-mqtt-gateway/blob/master/README.md)
-* Raspberry Pi Zero W or similar Linux device with Bluetooth and Wifi capabilities ([example](https://www.raspberrypi.org/products/raspberry-pi-zero-w/))
+* Raspberry Pi Zero W or similar Linux device with Bluetooth ([example](https://www.raspberrypi.org/products/raspberry-pi-zero-w/))
 
 ## Needed Software
 
