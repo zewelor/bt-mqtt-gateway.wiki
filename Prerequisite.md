@@ -5,6 +5,7 @@
 
 ## Needed Software
 
+* `bluez` (≥ 5.49 recommended)
 * `python3`
 * `pip3`
 * `python3-serial` (MySensors specific)
