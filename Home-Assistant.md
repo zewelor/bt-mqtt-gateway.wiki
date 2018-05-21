@@ -4,6 +4,18 @@ Configure HASS by editing the file ``configuration.yaml`` to be found in folder 
 
 After every change to the configuration file you'll need to restart HASS to make it aware of the changes. On my Hass.io system I perform the command ``hassio ha restart``.
 
+## Home Assistant mqtt config
+
+If you want to receive all sensors update after Home Assistant (re)start be sure to include birth_message in mqtt component configuration
+
+```yaml
+mqtt:
+  broker: 1.1.1.1
+  birth_message:
+    topic: 'homeassistant/status'
+    payload: 'online'
+```
+
 ## EQ3 Bluetooth smart thermostat
 
 To use your EQ3 Bluetooth smart thermostat in your HASS installation, add the following to your HASS `configuration.yaml` file:
