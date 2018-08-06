@@ -12,5 +12,5 @@
 
 ## Other Requirements
 
-* An MQTT broker
-* An MQTT client to interact with bt-mqtt-gateway (Desktop Client, Android App, Home Automation Software, ...)
+* MQTT broker
+* MQTT client to interact with bt-mqtt-gateway (Desktop Client, Android App, Home Automation Software, ...)
