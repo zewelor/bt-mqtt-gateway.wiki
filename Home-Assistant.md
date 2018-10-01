@@ -32,7 +32,9 @@ climate:
    mode_state_topic: thermostat/bedroom/mode 
    mode_command_topic: thermostat/bedroom/mode/set 
    away_mode_state_topic: thermostat/bedroom/away 
-   away_mode_command_topic: thermostat/bedroom/away/set 
+   away_mode_command_topic: thermostat/bedroom/away/set
+   payload_on: 'on'
+   payload_off: 'off'
    modes: 
      - boost 
      - away 
