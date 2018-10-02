@@ -101,7 +101,7 @@ plant:
     min_battery: 17
     min_conductivity: 500
     min_temperature: 15
-
+sensor: 
 - platform: mqtt
   state_topic: miflora/herbs/temperature
   name: "MiFlora Temperature"
