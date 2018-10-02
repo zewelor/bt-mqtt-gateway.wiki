@@ -23,25 +23,31 @@ To use your EQ3 Bluetooth smart thermostat in your HASS installation, add the fo
 ```yaml
 # Example configuration.yaml entry
 climate: 
- - platform: mqtt 
-   qos: 1 
-   name: Bedroom Thermostat
-   current_temperature_topic: thermostat/bedroom/current_temperature 
-   temperature_state_topic: thermostat/bedroom/target_temperature 
-   temperature_command_topic: thermostat/bedroom/target_temperature/set 
-   mode_state_topic: thermostat/bedroom/mode 
-   mode_command_topic: thermostat/bedroom/mode/set 
-   away_mode_state_topic: thermostat/bedroom/away 
-   away_mode_command_topic: thermostat/bedroom/away/set
-   payload_on: 'on'
-   payload_off: 'off'
-   modes: 
-     - heat 
-     - away 
-     - manual 
-     - auto 
-     - on 
-     - off
+  - platform: mqtt 
+    qos: 1 
+    name: Bedroom Thermostat
+    current_temperature_topic: thermostat/bedroom/current_temperature 
+    temperature_state_topic: thermostat/bedroom/target_temperature 
+    temperature_command_topic: thermostat/bedroom/target_temperature/set 
+    mode_state_topic: thermostat/bedroom/mode 
+    mode_command_topic: thermostat/bedroom/mode/set 
+    away_mode_state_topic: thermostat/bedroom/away 
+    away_mode_command_topic: thermostat/bedroom/away/set
+    payload_on: 'on'
+    payload_off: 'off'
+    modes: 
+      - heat 
+      - away 
+      - manual 
+      - auto 
+      - on 
+      - off
+
+sensors:
+  - platform: mqtt
+    name: "Livingroom eq3 valve state"
+    state_topic: "thermostat/livingroom/valve_state"
+    unit_of_measurement: "%"
 ```
 
 For an explanation of this config see the  [MQTT HVAC](https://www.home-assistant.io/components/climate.mqtt/) page on the HASS Wiki.
