@@ -45,8 +45,8 @@ climate:
 
 sensors:
   - platform: mqtt
-    name: "Livingroom eq3 valve state"
-    state_topic: "thermostat/livingroom/valve_state"
+    name: "Bedroom eq3 valve state"
+    state_topic: "thermostat/bedroom/valve_state"
     unit_of_measurement: "%"
 ```
 
