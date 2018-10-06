@@ -95,7 +95,7 @@ plant:
       battery: sensor.miflora_herbs_battery
       temperature: sensor.miflora_herbs_temperature
       conductivity: sensor.miflora_herbs_conductivity
-      brightness: sensor.miflora_herbs_brightness
+      brightness: sensor.miflora_herbs_light
     min_moisture: 20
     max_moisture: 60
     min_battery: 17
