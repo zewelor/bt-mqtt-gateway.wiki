@@ -40,8 +40,8 @@ climate:
       - away 
       - manual 
       - auto 
-      - on 
-      - off
+      - 'on'
+      - 'off'
 
 sensors:
   - platform: mqtt
