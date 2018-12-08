@@ -37,7 +37,6 @@ climate:
     payload_off: 'off'
     modes: 
       - heat 
-      - away 
       - manual 
       - auto 
       - 'on'
