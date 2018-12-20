@@ -38,9 +38,8 @@ climate:
     modes: 
       - heat 
       - manual 
-      - auto 
-      - 'on'
-      - 'off'
+      - boost 
+      - eco
 
 sensors:
   - platform: mqtt
