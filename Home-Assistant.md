@@ -104,27 +104,22 @@ sensor:
   state_topic: miflora/herbs/temperature
   name: "MiFlora Temperature"
   unit_of_measurement: "°C"
-  icon_template: mdi:thermometer
 - platform: mqtt
   state_topic: miflora/herbs/moisture
   name: "MiFlora Moisture"
   unit_of_measurement: "%"
-  icon_template: mdi:water
 - platform: mqtt
   state_topic: miflora/herbs/light
   name: "MiFlora Light"
   unit_of_measurement: "lux"
-  icon_template: mdi:lightbulb
 - platform: mqtt
   state_topic: miflora/herbs/conductivity
   name: "MiFlora Conductivity"
   unit_of_measurement: "us/cm"
-  icon_template: mdi:flash
 - platform: mqtt
   state_topic: miflora/herbs/battery
   name: "MiFlora Battery"
   unit_of_measurement: "%"
-  icon_template: mdi:battery-90
 ```
 
 For an explanation of this config see the  [Plant Monitor](https://www.home-assistant.io/components/plant/) page on the HASS Wiki.
