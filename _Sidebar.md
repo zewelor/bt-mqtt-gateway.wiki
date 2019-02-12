@@ -7,4 +7,5 @@
 - [**Home Assistant**](Home-Assistant)
 
 **Help**
+- [**Debug**](Debug)
 - [**Upgrade Bluez**](Upgrade-Bluez)
