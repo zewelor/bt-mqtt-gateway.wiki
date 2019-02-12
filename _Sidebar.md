@@ -5,3 +5,6 @@
 
 **Home Automation Integration**
 - [**Home Assistant**](Home-Assistant)
+
+**Help**
+- [**Upgrade Bluez**](Upgrade-Bluez)
