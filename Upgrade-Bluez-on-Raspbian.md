@@ -9,3 +9,6 @@ sudo make install
 sudo reboot
 bluetoothctl -v
 ```
+
+## Synology
+"I had to make some modification in Synology, because optware has not got every packages After I disabled udev and systemd I was able to compile ./configure --prefix=/usr --mandir=/usr/share/man --sysconfdir=/etc --localstatedir=/var --enable-experimental --disable-udev --disable-systemd"
