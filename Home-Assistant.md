@@ -123,3 +123,22 @@ sensor:
 ```
 
 For an explanation of this config see the  [Plant Monitor](https://www.home-assistant.io/components/plant/) page on the HASS Wiki.
+
+### Switchbot
+
+To use your [SwitchBot](https://www.switch-bot.com/) in your HASS installation, add the following to your HASS `configuration.yaml` file:
+
+```
+- platform: mqtt
+    name: "Heater Switch"
+    state_topic: "switchbot/bathroom/heater"
+    command_topic: "switchbot/bathroom/heater/set"
+    availability_topic: "switchbot/bathroom/heater/available"
+    payload_on: "ON"
+    payload_off: "OFF"
+    state_on: "ON"
+    state_off: "OFF"
+    optimistic: false
+    qos: 1
+    retain: false
+```
