@@ -65,7 +65,7 @@ sensor:
 
 ### For monitoring different people weight
 
-```
+```yaml
 platform: template
 sensors:
 weight_user1:
