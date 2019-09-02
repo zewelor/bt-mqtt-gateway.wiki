@@ -63,6 +63,31 @@ sensor:
   unit_of_measurement: "kg"
 ```
 
+### For monitoring different people weight
+
+```
+platform: template
+sensors:
+weight_user1:
+friendly_name: "weight user1"
+value_template: >-
+{% if states('sensor.miscale') | float >= 68 and states('sensor.miscale') | float <= 72 %}
+{{ states("sensor.miscale") }}
+{% endif %}
+unit_of_measurement: 'kg'
+icon_template: mdi:scale-bathroom
+platform: template
+sensors:
+weight_user2:
+friendly_name: "weight user2"
+value_template: >-
+{% if states('sensor.miscale') | float >= 77 and states('sensor.miscale') | float <= 82 %}
+{{ states("sensor.miscale") }}
+{% endif %}
+unit_of_measurement: 'kg'
+icon_template: mdi:scale-bathroom
+```
+
 For an explanation of this config see the  [MQTT Sensor](https://www.home-assistant.io/components/sensor.mqtt/) page on the HASS Wiki.
 
 ## Linak Desk
