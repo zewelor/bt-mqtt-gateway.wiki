@@ -58,9 +58,18 @@ To use your Xiaomi Mi Scale in your HASS installation, add the following to your
 # Example configuration.yaml entry
 sensor: 
 - platform: mqtt
-  name: "miscale"
+  name: "MiScale Weight"
   state_topic: "miscale/weight/kg"
   unit_of_measurement: "kg"
+- platform: mqtt
+  name: "MiScale Impedance"
+  state_topic: "miscale/impedance"
+  unit_of_measurement: "Ω"
+- platform: mqtt
+  name: "MiScale Datetime"
+  state_topic: "miscale/midatetime"
+  unit_of_measurement: "Datetime"
+
 ```
 
 ### For monitoring different people weight
