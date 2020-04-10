@@ -10,3 +10,5 @@
   ConnectionRefusedError: [Errno 111] Connection refused
   ```
   It's a connection problem to provided mqtt server. Double check ip / port / connectivity
+* Random bluetooth hangs on rpi3b ( maybe relate to others also ) :
+  https://github.com/raspberrypi/linux/issues/3518
