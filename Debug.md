@@ -9,3 +9,16 @@ To check systemd service logs
 Viewing MQTT messages
 
 `mosquitto_sub -h localhost -d -t '#'`
+
+## Docker
+
+To run bt-mqtt-gateway in a Docker container in debug mode
+
+add environment parameter -e DEBUG=true
+
+or in Docker-compose:
+
+```
+environment:
+- DEBUG=true
+```
